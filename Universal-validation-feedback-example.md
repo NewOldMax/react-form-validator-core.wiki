@@ -14,6 +14,7 @@ class ValidatorMessage extends ValidatorComponent {
             validatorListener,
             withRequiredValidator,
             containerProps,
+            children,
             ...rest
         } = this.props;
         const { isValid } = this.state;
